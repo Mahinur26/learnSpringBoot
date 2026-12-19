@@ -16,7 +16,6 @@ public class LearnSpringBootApplication {
 		SpringApplication.run(LearnSpringBootApplication.class, args);
 	}
     
-    
     @GetMapping 
     public String gurt(){
         return "yo gurta";
