@@ -26,3 +26,5 @@
 **DELETE**:
 
 **PUT**:
+
+**Controller:** A naming convention used in Spring Boot to define a class that groups related API endpoints. Each method in this class is an endpoint. So the LarperController contains api routes related to the Larper class.

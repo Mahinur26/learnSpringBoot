@@ -38,10 +38,13 @@ public class Larper {
         this.employed = employed;
     }
 
-    // Will complete this later -_-
     @Override
     public boolean equals(Object obj){
-        return false;
+        if(obj == null || getClass() != obj.getClass()){
+            return false;
+        }
+        Larper other = (Larper) obj;
+        return Objects.equals(id, other.id) && Objects.equals(name, other.name) && Objects.equals(employed, other.employed);
     }
     
     @Override
