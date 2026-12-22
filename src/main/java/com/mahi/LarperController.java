@@ -19,8 +19,8 @@ public class LarperController {
     
     public List<Larper> getLarpers(){
         return List.of( 
-            new Larper(1, "Sigma", true),
-            new Larper(2, "Mahi", false)
+            new Larper(1, "Sigma", false),
+            new Larper(2, "Mahi", true)
         );
     }
 }
