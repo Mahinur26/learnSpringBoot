@@ -12,11 +12,8 @@ import java.util.List;
 @RequestMapping ("api/v1/Larper")
 public class LarperController {
     // Use "Get"Mapping for GET requests
-    @GetMapping("/getLarpers")
-    public String getMethodName(@RequestParam String param) {
-        return new String();
-    }
-    
+    // Since no specific mapping is defined, this will be the default enpoint to ~/api/v1/Larper
+    @GetMapping
     public List<Larper> getLarpers(){
         return List.of( 
             new Larper(1, "Sigma", false),
