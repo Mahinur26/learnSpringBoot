@@ -20,4 +20,9 @@ public class LarperController {
             new Larper(2, "Mahi", true)
         );
     }
+
+    @GetMapping("/sigma")
+    public String Sigma(){
+        return "So sigma";
+    }
 }
