@@ -13,6 +13,10 @@
 
 - Docker speeds up deployments by using pre-built images
 
+- `pom.xml` is used to add dependencies, make sure to sync the Maven changes with `./mvnw clean compile` after editing this file
+
+- `docker exec -it postgres-learning-spring bash`: Use this command to execute your database then write `\l` to list the postgresql dbs and then `\c {name}` to connect to that specific db if you want to run sql commands.
+
 ## Definitions
 
 **cURL:** CLI tool/library that lets you send a request to a server. Using the URL we input + any metadata, the server sends back a plain text/raw response.
