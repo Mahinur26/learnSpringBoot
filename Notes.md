@@ -11,6 +11,8 @@
 
 - Primative values typically can't be null so we will use Object data types like Integer>int or Boolean>boolean
 
+- Docker speeds up deployments by using pre-built images
+
 ## Definitions
 
 **cURL:** CLI tool/library that lets you send a request to a server. Using the URL we input + any metadata, the server sends back a plain text/raw response.
@@ -28,3 +30,14 @@
 **PUT**:
 
 **Controller:** A naming convention used in Spring Boot to define a class that groups related API endpoints. Each method in this class is an endpoint. So the LarperController contains api routes related to the Larper class.
+
+**Docker**:
+- Container: Lightweight, standalone, and <ins>executable</ins> package of software. Our actual software running in the real world.
+- Image: Snapshot of a container that contains everthing needed to <ins>run</ins> the app. Since images are snapshots we can consider them immutable, and this allows for multiple versions in which we rebuild the image through a CI/CD pipeline each deployment and replace the old container.
+- Dockerfile: Script defining how to build the image.
+- Docker Compose: Tool for defining and running multi-container apps.
+- Registry: A repository for storing and distributing Docker images.
+- `docker compose up -d`: Creates and starts all the services defined in the Compose file
+- `docker compose stop`: Stops processes so they don't take up my port and system resources 
+- `docker compose ps`: 
+- `docker compose logs`: Shows logs
