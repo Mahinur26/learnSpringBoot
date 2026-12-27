@@ -7,6 +7,11 @@
 - For a quick run do this command in the project root: `./mvnw spring-boot:run`
 - Running a route example (or use Postman/an IDE): `curl http://localhost:8080/{route}` 
 
+**Loggining into DB**:
+1. `docker exec -it {containerName} bash`
+2. root@5a7fd4f86cd2:/# `psql -U {userName}`
+3. `\c {dbName}` 
+
 ## Additional quick bullets
 
 - Primative values typically can't be null so we will use Object data types like Integer>int or Boolean>boolean
@@ -45,3 +50,5 @@
 - `docker compose stop`: Stops processes so they don't take up my port and system resources 
 - `docker compose ps`: 
 - `docker compose logs`: Shows logs
+
+**JPA + Spring JPA:** Jakarta Persistence API (previously known as Java Persistence API), allows for Object-Relational Mapping (ORM) so as to bridge the objects in Java's OOP code to a relational database. Basically we can use database tables and manipulate records as regular Java objects.
