@@ -11,6 +11,7 @@
 1. `docker exec -it {containerName} bash`
 2. root@5a7fd4f86cd2:/# `psql -U {userName}`
 3. `\c {dbName}` 
+- Can see you class table with the command `\d {class}`
 
 ## Additional quick bullets
 
